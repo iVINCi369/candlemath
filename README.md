@@ -1,5 +1,10 @@
 # candlemath
 
+[![tests](https://github.com/iVINCi369/candlemath/actions/workflows/ci.yml/badge.svg)](https://github.com/iVINCi369/candlemath/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/candlemath.svg)](https://pypi.org/project/candlemath/)
+[![Python versions](https://img.shields.io/pypi/pyversions/candlemath.svg)](https://pypi.org/project/candlemath/)
+[![License](https://img.shields.io/pypi/l/candlemath.svg)](LICENSE)
+
 Technical indicators in plain Python. No dependencies, verified against an
 independent implementation, and provably free of lookahead.
 
